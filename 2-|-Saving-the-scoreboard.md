@@ -8,8 +8,8 @@ You should get a message, that the scoreboard was saved.
 Now you can stop/restart the server without losing the changes you made to the scoreboard.
 
 # You may be also interested in
-- Remove all panels
-- Stop the update timer
-- Start the update timer
-- Test all panels
-- Reload the configuration
+- Removing all panels
+- Stopping the update timer
+- Starting the update timer
+- Testing all panels
+- Reloading the configuration
