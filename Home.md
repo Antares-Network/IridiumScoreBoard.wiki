@@ -3,7 +3,7 @@ IridiumScoreBoard is a plugin, which allows you to create a sign based score boa
 ISB is mostly customizable. You can set the sign formatting and the messages.
 To Learn more about a topic, choose an item from the sidebar.
 
-# You may be also interested in
+# Contents
 - Adding panels to the scoreboard
 - Saving the scoreboard
 - Removing all panels
